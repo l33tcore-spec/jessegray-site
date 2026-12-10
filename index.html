@@ -128,7 +128,21 @@
     @media(max-width:360px){.featured .book-cover{width:124px}.featured .book-title{font-size:30px}}
     .identity-title{letter-spacing:0;text-transform:none}
     .software-title{font-size:28px;line-height:1.2;color:var(--silver);text-wrap:balance}
-    .resource-link{margin-block:20px 0}.resource-link a{color:var(--cyan);text-underline-offset:.2em}
+    .resource-link{margin-top:24px}
+    .resource-banner{display:grid;grid-template-columns:148px minmax(0,1fr) auto;align-items:center;gap:24px;padding:18px 24px;border:1px solid #49818c;border-radius:8px;background:#14262b;text-decoration:none}
+    .resource-banner:hover{border-color:var(--cyan);background:#1a3036}
+    .resource-art{width:148px;height:100px;object-fit:contain}
+    .resource-copy{display:grid;gap:4px}
+    .resource-label{color:#f3ca73;font-size:13px;font-weight:850;text-transform:uppercase}
+    .resource-title{color:var(--text);font-size:26px;font-weight:850;line-height:1.2;text-wrap:balance}
+    .resource-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:6px;background:var(--cyan);color:var(--bg);font-weight:850;line-height:1.3}
+    .resource-banner:hover .resource-action{background:#8adbeb}
+    @media(max-width:700px){
+      .resource-banner{grid-template-columns:84px minmax(0,1fr);gap:10px 14px;padding:14px}
+      .resource-art{width:84px;height:72px}
+      .resource-title{font-size:20px}
+      .resource-action{grid-column:2;justify-self:start}
+    }
   </style>
 </head>
 <body>
@@ -158,7 +172,16 @@
       </div>
     </section>
 
-    <p class="wrap resource-link"><a href="first-30-days-dealership-gm-checklist/">Free First 30 Days Checklist for Dealership GMs</a></p>
+    <div class="wrap resource-link">
+      <a class="resource-banner" href="first-30-days-dealership-gm-checklist/" aria-labelledby="checklist-banner-title">
+        <img class="resource-art" src="assets/dealership-checklist-preview.svg" width="148" height="100" alt="">
+        <span class="resource-copy">
+          <span class="resource-label">Free Checklist</span>
+          <span class="resource-title" id="checklist-banner-title">First 30 Days Checklist for Dealership GMs</span>
+        </span>
+        <span class="resource-action">Open checklist <span aria-hidden="true">&rarr;</span></span>
+      </a>
+    </div>
 
     <section class="hero"><div class="wrap hero-grid"><div class="flow"><h1 class="identity-title" id="jesse-gray"><span class="grad">Jesse Gray</span></h1><p class="lead">Founder of L33TCORE Industries and author of <cite>Run The Store, Don&rsquo;t Chase It</cite> and <cite>A Collection of Thoughts</cite>.</p><h2 class="software-title">Software for Complex Decisions</h2><p class="sublead">L33TCORE builds practical decision-support software for people working through messy records, unclear workflows, and complex decisions. Finance Fixer and APEX help turn scattered information into cleaner structure, better review paths, and more useful conversations. Built for the work before the decision.</p><div class="actions"><a class="btn finance-btn" href="#finance-fixer">Explore Finance Fixer</a><a class="btn apex-btn" href="#apex">Explore APEX</a><a class="btn primary" href="#contact">Contact L33TCORE</a></div></div><aside class="hero-panel" aria-label="L33TCORE product suite"><div class="hero-logo"><img src="assets/l33tcore-primary-lockup-safe.png" alt="L33TCORE Industries logo lockup"></div><div class="mini-suite"><div class="mini-card finance"><strong>Finance Fixer</strong><span>Financial record cleanup, transaction analysis, and review-ready outputs.</span></div><div class="mini-card apex"><strong>APEX</strong><span>Professional review, coaching workflow, redaction, scoring, and reporting.</span></div></div></aside></div></section>
 

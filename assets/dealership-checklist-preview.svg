@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 100" fill="none">
+  <rect x="12" y="9" width="116" height="82" rx="7" fill="#0b181e" stroke="#3f6570"/>
+  <path d="M20 76h100M101 17v66M29 17v66" stroke="#27434b"/>
+  <path d="M28 66h10m65-25h16m-16 11h9" stroke="#4f8591" stroke-linecap="round"/>
+  <g transform="rotate(-9 73 50)">
+    <rect x="47" y="10" width="62" height="83" rx="5" fill="#080e12" opacity=".52"/>
+    <rect x="43" y="5" width="62" height="83" rx="5" fill="#f4ead1"/>
+    <path d="M43 13h62v12H43z" fill="#e5b95b"/>
+    <path d="M56 19h24" stroke="#40371f" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M68 35h26M68 49h26M68 63h26M68 77h19" stroke="#62736d" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#133d48">
+      <rect x="53" y="30" width="10" height="10" rx="2"/>
+      <rect x="53" y="44" width="10" height="10" rx="2"/>
+      <rect x="53" y="58" width="10" height="10" rx="2"/>
+    </g>
+    <path d="m55.5 35 1.5 1.5 3.5-3.5m-5 16 1.5 1.5 3.5-3.5m-5 16 1.5 1.5 3.5-3.5" stroke="#9ce0eb" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="53.5" y="72.5" width="9" height="9" rx="1.5" stroke="#52727a"/>
+  </g>
+</svg>
